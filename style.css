@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY – MARBLE FULL PAGE */
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+  text-align: center;
+
+  background-image: url("images/marble-bg.jpg");
+  background-repeat: repeat;     /* marble cantik repeat */
+  background-size: auto;
+  background-position: center;
+}
+
+/* CONTAINER – ALIGN SAHAJA (NO BACKGROUND) */
+.container {
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+/* SECTIONS */
+section {
+  padding: 40px 20px;
+}
+
+/* HERO */
+.hero-img {
+  width: 100%;
+  display: block;
+  margin: 20px auto;
+}
+
+/* PROMO */
+.promo h1 {
+  font-size: 52px;
+  font-family: 'Playfair Display', serif;
+}
+
+.promo h2 {
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+/* GALLERY */
+.gallery {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.gallery img {
+  width: 46%;
+  border-radius: 8px;
+  display: block;
+}
+
+/* BUTTON */
+.btn {
+  display: block;
+  width: 220px;
+  margin: 25px auto;
+  background: #4a4a4a;
+  color: white;
+  padding: 14px 40px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 14px;
+  letter-spacing: 2px;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: #222;
+}
+
+/* WHATSAPP SECTION – NO BACKGROUND */
+.whatsapp {
+  padding: 40px 20px;
+}
+
+.wa-btn {
+  display: inline-block;
+  margin-top: 15px;
+  background: #25d366;
+  color: white;
+  padding: 14px 40px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* FOOTER – TRANSPARENT */
+footer {
+  font-size: 12px;
+  padding: 15px;
+}
+
+/* FLOATING WHATSAPP */
+.wa-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+/* DESKTOP */
+@media (min-width: 768px) {
+  .container {
+    max-width: 420px;
+  }
+}
